@@ -1,3 +1,8 @@
 <resources>
     <string name="app_name">AppConvertir-Pablo_Quiroz</string>
+    <string name="titulo_app">Convertidor de Base N</string>
+    <string name="hint_numero">Número en base N</string>
+    <string name="hint_base">Base (2 a 9)</string>
+    <string name="texto_boton">Convertir</string>
+    <string name="resultado_inicial">Resultado: </string>
 </resources>
